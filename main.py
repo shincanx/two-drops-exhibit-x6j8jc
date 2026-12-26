@@ -25,6 +25,9 @@ placard reads itself. Nothing here shouts, which is exactly why it
 stings: the machine has been turned into a gallery, the two drops
 into a masterpiece, and the person who left them into an artist who
 would rather stay unknown than make a fresh pot for everyone else.
+The placard never raises its voice; it simply hangs there, framed by
+the machine itself, waiting for the artist to come back and sign it
+the only way that matters -- with a full pot, brewed for the room.
 """
 
 import os
